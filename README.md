@@ -1,14 +1,17 @@
 # ⚛️ File Hashing SHA-256 (React & Web3 Readiness)
 
-Aplikasi web sederhana menggunakan **React** untuk konversi *file* menjadi *SHA-256* secara *client-side*. Ini mendemonstrasikan **Integritas Data** yang penting untuk Web3.
+Aplikasi web sederhana yang dibangun menggunakan **React** untuk menghitung *hash* SHA-256 dari file yang diunggah secara *client-side* (di browser).
+
+Proyek ini bertujuan untuk mendemonstrasikan konsep **Integritas Data** dan **Verifikasi** yang sangat fundamental dalam ekosistem Web3 dan teknologi Blockchain.
 
 ## 🚀 Fitur
 
-* Perhitungan Hash SHA-256 instan.
-* Notifikasi modern menggunakan SweetAlert2.
-* Perhitungan sepenuhnya lokal, aman, dan tanpa server.
+* Konversi *Hash* SHA-256 instan menggunakan `crypto-js`.
+* Konversi sepenuhnya lokal (*client-side*), tidak ada file yang diunggah ke server.
 
 ## 🛠️ Instalasi dan Jalankan Lokal
+
+Pastikan Anda memiliki Node.js terinstal.
 
 1.  **Clone Repositori:**
     ```bash
@@ -25,3 +28,5 @@ Aplikasi web sederhana menggunakan **React** untuk konversi *file* menjadi *SHA-
     ```bash
     npm run dev
     ```
+
+Aplikasi akan berjalan di `http://localhost:5173`.

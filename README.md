@@ -12,8 +12,8 @@ Aplikasi web sederhana menggunakan **React** untuk konversi *file* menjadi *SHA-
 
 1.  **Clone Repositori:**
     ```bash
-    git clone <URL_REPO_ANDA>
-    cd <NAMA_FOLDER_ANDA>
+    git clone https://github.com/Moch-Iqbaal/Conver-File-To-Hash256.git
+    cd Conver-File-To-Hash256
     ```
 
 2.  **Instal Dependensi:**
